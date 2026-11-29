@@ -2,7 +2,7 @@
 
 Minimal personal website for https://daniel7an.github.io/.
 
-Plain HTML and CSS with no build step and no dependencies. A little inline JavaScript drives the light/dark toggle, the paper clips and their captions, the BibTeX buttons and the visitor map; the content renders without it.
+Plain HTML and CSS with no build step and no dependencies. Fonts (`assets/fonts/`) and the news emoji (`assets/emoji/`) are self-hosted, so the page loads nothing from other sites except the visitor-map data. A little inline JavaScript drives the light/dark toggle, the paper clips and their captions, the BibTeX buttons and the visitor map; the content renders without it.
 
 ## Preview
 
