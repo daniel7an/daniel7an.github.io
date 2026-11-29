@@ -2,7 +2,7 @@
 
 Minimal personal website for https://daniel7an.github.io/.
 
-Plain HTML and CSS with no build step and no dependencies. The only JavaScript is ~14 inline lines driving the light/dark toggle; the page renders correctly without it, in light.
+Plain HTML and CSS with no build step and no dependencies. Fonts (`assets/fonts/`) and the news emoji (`assets/emoji/`) are self-hosted, so the page loads nothing from other sites except the visitor-map data. A little inline JavaScript drives the light/dark toggle, the paper clips and their captions, the BibTeX buttons and the visitor map; the content renders without it.
 
 ## Preview
 
@@ -20,11 +20,15 @@ Edit `index.html` for content and `style.css` for appearance. Replace `assets/po
 - https://github.com/daniel7an — GitHub profile.
 - Site image supplied by Tatul.
 
-The introduction is draft copy for review. The CV button links to `assets/cv.pdf`, which is not committed yet — drop the PDF at that path to make it live. Projects are intentionally omitted from v1.
+The CV button links to `assets/cv.pdf`; replace that file to update it. `404.html` is the page GitHub Pages shows for unknown addresses.
+
+## Reviewing changes before they go live
+
+GitHub Pages publishes only the `main` branch, so work happens on a branch and goes live when its pull request is merged. To look at a branch first, either run it locally (see Preview) or connect the repository to Cloudflare Pages, which posts a preview link on every pull request (no build command, output directory `/`).
 
 ## Visitor map
 
-The footer map shows roughly where visitors come from. The dotted land layer is `assets/world-dots.svg`; the dots on top come from a small Cloudflare Worker in `visitor-map/` that stores only a rounded city location and a count per city (no IPs). Each browser is counted at most once every 30 days.
+The footer map shows roughly where visitors come from. The dotted land layer is `assets/world-dots.svg`; the dots on top come from a small Cloudflare Worker in `visitor-map/` that stores only a rounded city location and a count per city (no IPs). Each browser is counted at most once every 30 days, and only on https://daniel7an.github.io itself: previews, localhost and automated browsers are not counted. After changing `worker.js`, redeploy it with `npx wrangler deploy` from `visitor-map/`.
 
 One-time setup (free Cloudflare account):
 
