@@ -22,8 +22,27 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
-  <link rel="stylesheet" href="style.css?v=20261125j">
+  <link rel="stylesheet" href="style.css?v=20261129a">
   <title>Tatul Danielyan | AI Researcher</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Tatul Danielyan",
+    "url": "https://daniel7an.github.io/",
+    "image": "https://daniel7an.github.io/assets/portrait.jpg",
+    "jobTitle": "AI Researcher",
+    "worksFor": {"@type": "Organization", "name": "Metric AI Lab", "url": "https://metricailab.com"},
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "National Polytechnic University of Armenia"},
+    "knowsAbout": ["Robot learning", "Embodied AI", "Robotic manipulation", "Vision-language models", "Retrieval-augmented generation"],
+    "sameAs": [
+      "https://scholar.google.com/citations?user=ZA109bAAAAAJ",
+      "https://github.com/daniel7an",
+      "https://www.linkedin.com/in/tatul-danielyan/",
+      "https://x.com/daniel7an"
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -92,7 +111,14 @@
             <h3><a href="https://drive.google.com/file/d/1b45NIzJ-IWcFIV9rIdfehMAO4Ludr-r0/view">RoboGrade: Measuring Robotic Execution Quality Beyond Binary Success</a></h3>
             <p class="authors">Zaruhi Navasardyan, <strong>Tatul Danielyan</strong>, M. Hamazaspyan, Hrant Davtyan</p>
             <p class="paper-description">A benchmark of ~2,300 manipulation episodes from 23 sources and 15 robot embodiments, with a 0-5 execution-quality score reaching 80% agreement with human preferences.</p>
-            <div class="links paper-links"><a href="https://drive.google.com/file/d/1b45NIzJ-IWcFIV9rIdfehMAO4Ludr-r0/view">Paper</a></div>
+            <div class="links paper-links"><a href="https://drive.google.com/file/d/1b45NIzJ-IWcFIV9rIdfehMAO4Ludr-r0/view">Paper</a><button class="bib-toggle" type="button" aria-expanded="false" aria-controls="bib-robograde">BibTeX</button></div>
+            <div class="bib" id="bib-robograde" hidden><pre>@misc{navasardyan2026robograde,
+  title  = {RoboGrade: Measuring Robotic Execution Quality Beyond Binary Success},
+  author = {Navasardyan, Zaruhi and Danielyan, Tatul and Hamazaspyan, M. and Davtyan, Hrant},
+  year   = {2026},
+  note   = {Under review},
+  url    = {https://drive.google.com/file/d/1b45NIzJ-IWcFIV9rIdfehMAO4Ludr-r0/view}
+}</pre><button class="bib-copy" type="button">Copy</button></div>
           </div>
         </article>
         <article class="paper has-media">
@@ -115,7 +141,16 @@
             <h3><a href="https://arxiv.org/abs/2609.03611">FailBench: How Reliable are VLMs at Judging Robot Task Success?</a></h3>
             <p class="authors">Zaruhi Navasardyan, <strong>Tatul Danielyan</strong>, Hrant Davtyan</p>
             <p class="paper-description">A benchmark of 2,197 robot manipulation episodes from 14 datasets, with a curation and evaluation pipeline for 13 VLM success detectors.</p>
-            <div class="links paper-links"><a href="https://arxiv.org/abs/2609.03611">arXiv</a><a href="https://arxiv.org/pdf/2609.03611">PDF</a><a href="https://metric-ai-lab.github.io/failbench/">Project</a></div>
+            <div class="links paper-links"><a href="https://arxiv.org/abs/2609.03611">arXiv</a><a href="https://arxiv.org/pdf/2609.03611">PDF</a><a href="https://metric-ai-lab.github.io/failbench/">Project</a><button class="bib-toggle" type="button" aria-expanded="false" aria-controls="bib-failbench">BibTeX</button></div>
+            <div class="bib" id="bib-failbench" hidden><pre>@misc{navasardyan2026failbench,
+  title         = {FailBench: How Reliable are VLMs at Judging Robot Task Success?},
+  author        = {Navasardyan, Zaruhi and Danielyan, Tatul and Davtyan, Hrant},
+  year          = {2026},
+  eprint        = {2609.03611},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2609.03611}
+}</pre><button class="bib-copy" type="button">Copy</button></div>
           </div>
         </article>
         <article class="paper has-media">
@@ -149,7 +184,16 @@
             <h3><a href="https://arxiv.org/abs/2608.29284">Cloud and On-Premises Deployment of Uzbek Legal RAG via Targeted Retriever Fine-Tuning</a></h3>
             <p class="authors"><strong>Tatul Danielyan</strong>, Mariam Avetisyan, Hrant Davtyan</p>
             <p class="paper-description">Trained and open-sourced UTE-1, a state-of-the-art open Uzbek text embedder (top-5 retrieval 87.6% to 91.6%), for a legal RAG assistant serving ~30k queries/month in cloud and on-premises deployments.</p>
-            <div class="links paper-links"><a href="https://arxiv.org/abs/2608.29284">arXiv</a><a href="https://arxiv.org/pdf/2608.29284">PDF</a><a href="https://metric-ai-lab.github.io/Uzbek-Legal-RAG/">Project</a></div>
+            <div class="links paper-links"><a href="https://arxiv.org/abs/2608.29284">arXiv</a><a href="https://arxiv.org/pdf/2608.29284">PDF</a><a href="https://metric-ai-lab.github.io/Uzbek-Legal-RAG/">Project</a><button class="bib-toggle" type="button" aria-expanded="false" aria-controls="bib-uzbek">BibTeX</button></div>
+            <div class="bib" id="bib-uzbek" hidden><pre>@misc{danielyan2026uzbeklegalrag,
+  title         = {Cloud and On-Premises Deployment of Uzbek Legal RAG via Targeted Retriever Fine-Tuning},
+  author        = {Danielyan, Tatul and Avetisyan, Mariam and Davtyan, Hrant},
+  year          = {2026},
+  eprint        = {2608.29284},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2608.29284}
+}</pre><button class="bib-copy" type="button">Copy</button></div>
           </div>
         </article>
       </section>
@@ -216,16 +260,32 @@
     });
   })();
   (function(){
+    // BibTeX: show/hide the citation under each paper and copy it.
+    document.querySelectorAll('.bib-toggle').forEach(function(b){
+      var box=document.getElementById(b.getAttribute('aria-controls'));
+      b.addEventListener('click',function(){
+        var open=box.hidden;box.hidden=!open;b.setAttribute('aria-expanded',open);
+      });
+      var c=box.querySelector('.bib-copy');
+      c.addEventListener('click',function(){
+        var t=box.querySelector('pre').textContent;
+        function done(){c.textContent='Copied';setTimeout(function(){c.textContent='Copy'},1500)}
+        if(navigator.clipboard)navigator.clipboard.writeText(t).then(done,function(){});
+      });
+    });
+  })();
+  (function(){
     // Visitor map: data comes from the Cloudflare Worker in visitor-map/.
     var fig=document.querySelector('.visitor-map'),api=fig&&fig.dataset.api;
     if(!api)return;
     var W=900,H=380,LATMAX=84,LATMIN=-58,NS='http://www.w3.org/2000/svg';
-    // Count this browser at most once every 30 days; after counting, fetch
+    // Count this browser at most once every 30 days, and only on the live site
+    // (not previews, localhost or automated browsers); after counting, fetch
     // fresh data so a new visitor sees their own dot.
     var ping=Promise.resolve(false);
     try{
       var last=+localStorage.getItem('vm-visit')||0;
-      if(Date.now()-last>2592e6){
+      if(location.hostname==='daniel7an.github.io'&&!navigator.webdriver&&Date.now()-last>2592e6){
         localStorage.setItem('vm-visit',Date.now());
         ping=fetch(api+'/visit',{method:'POST'}).then(function(){return true},function(){return false});
       }

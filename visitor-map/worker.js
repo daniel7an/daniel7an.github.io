@@ -52,7 +52,7 @@ export default {
       // Only count visits made from the site itself, and skip obvious bots.
       const ua = request.headers.get("User-Agent") || "";
       const cf = request.cf || {};
-      if (!ALLOWED_ORIGINS.includes(origin) || /bot|crawl|spider|preview/i.test(ua) || !cf.latitude) {
+      if (!ALLOWED_ORIGINS.includes(origin) || /bot|crawl|spider|preview|headless|lighthouse/i.test(ua) || !cf.latitude) {
         return new Response(null, { status: 204, headers });
       }
       const lat = Math.round(parseFloat(cf.latitude) * 10) / 10;
