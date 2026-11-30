@@ -197,6 +197,24 @@
         </article>
       </section>
 
+      <section id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title"><a href="#projects">Projects</a></h2>
+        <article class="paper has-media">
+          <figure class="paper-media story">
+            <video src="assets/media/roboeval.mp4" poster="assets/media/roboeval.jpg" width="440" height="330" muted loop playsinline autoplay preload="metadata" aria-label="Two Franka arms in simulation completing the eight challenge tasks, four at a time: lifting a pot, lifting a tray, stacking two blocks, rotating a valve, handing over a rod, packing a box, and picking and shelving books."></video>
+            <span class="ov ov-tag" style="left:6px" data-from="0" data-to="9.5">Tasks 1&ndash;4 of 8</span>
+            <span class="ov ov-tag" style="left:6px" data-from="9.5" data-to="99">Tasks 5&ndash;8 of 8</span>
+            <div class="ov-track" aria-hidden="true"><i></i><b style="left:50%"></b></div>
+          </figure>
+          <div class="paper-body">
+            <div class="paper-meta"><span class="venue">2nd place, CoRL 2026</span></div>
+            <h3><a href="https://github.com/Metric-AI-Lab/roboeval-bimanual-2026">RoboEval Diagnostic Bimanual Challenge</a></h3>
+            <p class="paper-description">A policy for eight two-arm Franka tasks in simulation. For seven tasks, a ResNet-18 pose network estimates the object pose from three cameras and the joint angles, and a scripted controller moves both arms; LiftTray runs a learned flow-matching policy. It scored 0.982 RDS on 1,000 held-out seeds per task, with 14.8 GPU-hours of training.</p>
+            <div class="links paper-links"><a href="https://github.com/Metric-AI-Lab/roboeval-bimanual-2026">Code</a><a href="https://huggingface.co/Metric-AI/roboeval-bimanual-2026">Weights</a><a href="https://robo-eval.github.io/challenge.html">Challenge</a></div>
+          </div>
+        </article>
+      </section>
+
       <section id="background" aria-labelledby="background-title">
         <h2 id="background-title"><a href="#background">Background</a></h2>
         <div class="background-row"><div><h3><img class="logo" src="assets/metric.svg" alt="" width="14" height="14">Metric AI Lab</h3><p>AI Researcher</p></div><span class="dates">2024–present</span></div>
