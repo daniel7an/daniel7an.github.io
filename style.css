@@ -32,7 +32,6 @@ h1,h2,h3,.lead{font-family:var(--serif);font-optical-sizing:auto}
 h1{font-size:var(--fs-h1);line-height:1.1;letter-spacing:-.6px;font-weight:600;margin:0 0 10px}
 .role{font-size:var(--fs-md);color:var(--muted);margin:0 0 20px}
 .lead{font-size:var(--fs-lead);line-height:1.45;font-weight:400;color:var(--text);letter-spacing:-.1px;max-width:30em}
-.vision{font-size:var(--fs-md);line-height:1.6;color:var(--text2);max-width:36em;margin:-4px 0 0}
 .role a{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px;white-space:nowrap}
 .role a:hover{color:var(--link);text-decoration-color:currentColor}
 p{margin:0 0 16px}
