@@ -14,6 +14,7 @@ Edit `index.html` for content and `style.css` for appearance. Replace `assets/po
 
 ## Content sources
 
+- https://arxiv.org/abs/2611.40931 — RoboGrade title, authors, and summary.
 - https://arxiv.org/abs/2609.03611 — FailBench title, authors, and summary.
 - https://arxiv.org/abs/2608.29284 — Uzbek Legal RAG title, authors, and acceptance status.
 - https://www.linkedin.com/in/tatul-danielyan/ — university and study years.
