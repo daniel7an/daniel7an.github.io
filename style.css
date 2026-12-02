@@ -162,7 +162,6 @@ h3 a{color:var(--text)}
 .vm-tip span{opacity:.75}
 @media(prefers-reduced-motion:reduce){.vm-dots circle{transition:none}}
 .visitor-map:not(.has-data){display:none}
-.updated{font-size:var(--fs-sm);color:var(--muted);margin:20px 0 0}
 .skip-link{position:absolute;left:16px;top:-80px;background:var(--bg);padding:8px;z-index:2}
 .skip-link:focus{top:8px}
 

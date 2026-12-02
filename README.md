@@ -38,4 +38,4 @@ One-time setup (free Cloudflare account):
 3. `npx wrangler deploy` and copy the `https://visitor-map.<you>.workers.dev` URL
 4. Put that URL in the `data-api` attribute of the `.visitor-map` figure in `index.html`
 
-Until `data-api` is set (or if the Worker is unreachable), the map stays hidden and the footer shows only the "Last updated" line.
+Until `data-api` is set (or if the Worker is unreachable), the map stays hidden and the footer is empty.
