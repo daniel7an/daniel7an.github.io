@@ -7,11 +7,13 @@
   color-scheme:dark;
   --bg:#141517;--text:#e8e7e3;--text2:#b3b1ab;--muted:#93918b;
   --link:#8ab4d8;--line:#2b2c2f;--chip:#1c242c;--rule:#4a4843;--map:#2c2e31;
+  --ok:#6fbf8a;--bad:#e5807a;--warn:#d9a650;
 }
 :root[data-theme="light"]{
   color-scheme:light;
   --bg:#faf9f6;--text:#292d31;--text2:#535b61;--muted:#656b70;
   --link:#305c7e;--line:#e3e2dd;--chip:#edf1f3;--rule:#c9c7c1;--map:#e4e2dc;
+  --ok:#2e7d52;--bad:#b8423a;--warn:#a8701a;
 }
 :root{
   --serif:"Source Serif 4",Georgia,serif;
@@ -75,18 +77,29 @@ h3 a{color:var(--text)}
 .paper-media::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--text) 12%,transparent);pointer-events:none;z-index:2}
 /* Gutters between panels of multi-panel clips (side by side, or 2x2). */
 .ov-panels{position:absolute;inset:0;pointer-events:none}
+/* Clip = frame + caption. Text labels live in the caption, not on the footage. */
+.clip{margin:4px 0 0;min-width:0}
+.clip .paper-media{margin:0}
+.cap{display:grid;gap:0 12px;margin-top:8px;font-size:var(--fs-xs);line-height:1.5}
+.cap.cols{grid-template-columns:1fr 1fr}
+.slot{display:grid;min-width:0}
+.cap-label{color:var(--muted)}
+.live{display:grid;min-height:1.5em}
+.cap-item{grid-area:1/1;color:var(--text2);opacity:0;transition:opacity .2s;display:flex;align-items:center;gap:6px;white-space:nowrap}
+.cap-item.on{opacity:1}
+.cap-item::before{content:"";width:6px;height:6px;border-radius:50%;flex:none;background:var(--muted)}
+.cap-item.slow{font-style:italic;color:var(--muted)}
+.cap-item.slow::before{display:none}
+.cap-item.ok::before{background:var(--ok)}
+.cap-item.bad::before{background:var(--bad)}
+.cap-item.warn::before{background:var(--warn)}
+@media(prefers-reduced-motion:reduce){.cap-item{transition:none}}
 .ov-panels::before,.ov-panels::after{content:"";position:absolute;background:var(--bg)}
 .ov-panels::before{left:calc(50% - 1px);top:0;bottom:0;width:2px}
 .ov-panels.grid::after{top:calc(50% - 1px);left:0;right:0;height:2px}
 .paper-media video,.paper-media svg{display:block;width:100%;height:100%;object-fit:cover}
 .ov{position:absolute;opacity:0;transition:opacity .2s;pointer-events:none;font-size:9.5px;line-height:1;font-weight:600;color:#f4f3ef;font-variant-numeric:tabular-nums;white-space:nowrap}
 .ov.on{opacity:1}
-.ov-tag{top:6px;padding:3px 5px;border-radius:3px;background:rgba(10,12,14,.7)}
-.ov-event{top:23px;padding:3px 5px;border-radius:3px;background:#c8413b}
-.ov-event.warn{background:#b7791f}
-.ov-slow{right:6px;bottom:10px;padding:3px 5px;border-radius:3px;background:rgba(10,12,14,.7);font-weight:500;font-style:italic}
-.ov-ok{bottom:10px;padding:3px 5px;border-radius:3px;background:#2e7d52}
-.ov-ok::before{content:"\2713\00a0"}
 .ov-ring{width:26px;height:26px;margin:-13px 0 0 -13px;border:2px solid #ff6b5e;border-radius:50%;box-shadow:0 0 0 2px rgba(0,0,0,.35)}
 .ov-ring.on{animation:ov-pulse .8s ease-out infinite alternate}
 @keyframes ov-pulse{from{transform:scale(.8)}to{transform:scale(1.15)}}
@@ -191,7 +204,7 @@ h3 a{color:var(--text)}
   .news li{grid-template-columns:1fr;gap:0;padding:8px 0}
   .news-scroll{max-height:22em}
   .paper.has-media{grid-template-columns:minmax(0,1fr)}
-  .paper-media{width:100%;max-width:440px;margin:0 0 16px}
+  .clip{width:100%;max-width:440px;margin:0 0 16px}
 }
 .not-found{padding:96px 0 0}
 .not-found .lead{margin:8px 0 24px}

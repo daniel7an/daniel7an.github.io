@@ -21,7 +21,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/ibmplexsans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/sourceserif4-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=20261202a">
+  <link rel="stylesheet" href="style.css?v=20261202b">
   <title>Tatul Danielyan | AI Researcher</title>
   <script type="application/ld+json">
   {
@@ -83,17 +83,11 @@
       <section id="research" aria-labelledby="research-title">
         <h2 id="research-title"><a href="#research">Research</a></h2>
         <article class="paper has-media">
-          <figure class="paper-media story">
+          <figure class="clip">
+          <div class="paper-media story">
             <video src="assets/media/robograde.mp4" poster="assets/media/robograde.jpg" width="440" height="330" muted loop playsinline autoplay preload="metadata" aria-label="Two robot runs inserting a cylinder into a board, seen from the wrist camera. The left run is clean. In the right run the robot drops the cylinder, grasps it again, and finishes. Both count as a success; RoboGrade scores them 5.0 and 4.0."></video>
             <span class="ov-panels" aria-hidden="true"></span>
-            <span class="ov ov-tag" style="left:6px" data-from="0" data-to="12.2">Clean run</span>
-            <span class="ov ov-tag" style="left:calc(50% + 6px)" data-from="0" data-to="12.2">Drop + retry</span>
-            <span class="ov ov-slow" data-from="3.3" data-to="6.2">Slow motion</span>
             <span class="ov ov-ring" style="left:83%;top:52%" data-from="4.3" data-to="5.9"></span>
-            <span class="ov ov-event" style="left:calc(50% + 6px)" data-from="4.3" data-to="6.4">Dropped</span>
-            <span class="ov ov-event warn" style="left:calc(50% + 6px)" data-from="6.4" data-to="8.4">Regrasp</span>
-            <span class="ov ov-ok" style="left:6px" data-from="5.6" data-to="12.2">Success</span>
-            <span class="ov ov-ok" style="left:calc(50% + 6px)" data-from="11.8" data-to="12.2">Success</span>
             <div class="ov ov-card" data-from="12.2" data-to="99">
               <table>
                 <thead><tr><th></th><th>Clean</th><th>Drop + retry</th></tr></thead>
@@ -106,6 +100,11 @@
               </table>
             </div>
             <div class="ov-track" aria-hidden="true"><i></i><b style="left:28.3%"></b></div>
+          </div>
+          <figcaption class="cap cols">
+            <span class="slot"><span class="cap-label">Clean run</span><span class="live"><span class="cap-item slow" data-from="3.3" data-to="5.6">Slow motion</span><span class="cap-item ok" data-from="5.6" data-to="99">Success</span></span></span>
+            <span class="slot"><span class="cap-label">Drop + retry</span><span class="live"><span class="cap-item slow" data-from="3.3" data-to="4.3">Slow motion</span><span class="cap-item bad" data-from="4.3" data-to="6.4">Dropped</span><span class="cap-item warn" data-from="6.4" data-to="8.4">Regrasp</span><span class="cap-item ok" data-from="11.8" data-to="99">Success</span></span></span>
+          </figcaption>
           </figure>
           <div class="paper-body">
             <div class="paper-meta"><span class="venue pending">Under review</span><span>2026</span></div>
@@ -125,19 +124,20 @@
           </div>
         </article>
         <article class="paper has-media">
-          <figure class="paper-media story">
+          <figure class="clip">
+          <div class="paper-media story">
             <video src="assets/media/failbench.mp4" poster="assets/media/failbench.jpg" width="440" height="330" muted loop playsinline autoplay preload="metadata" aria-label="A robot arm carries an apple toward a blue bowl and drops it on the way; the bowl stays empty. Gemma-4-31B-it still answered success."></video>
-            <span class="ov ov-tag" style="left:6px" data-from="0" data-to="10.4">Task: put the apple in the bowl</span>
-            <span class="ov ov-slow" data-from="2.3" data-to="5.2">Slow motion</span>
             <span class="ov ov-ring" style="left:40%;top:62%" data-from="3.3" data-to="4.2"></span>
-            <span class="ov ov-event" style="left:6px" data-from="3.4" data-to="6.2">Apple dropped</span>
-            <span class="ov ov-event" style="left:6px" data-from="6.2" data-to="10.4">Bowl still empty</span>
             <div class="ov ov-card ov-verdict" data-from="10.4" data-to="99">
               <span class="ov-k">VLM verdict</span>
               <strong>Success <span class="x" aria-hidden="true">&#x2717;</span></strong>
               <span class="ov-k">Ground truth: failure<br>(the bowl is empty)</span>
             </div>
             <div class="ov-track" aria-hidden="true"><i></i><b style="left:26%"></b></div>
+          </div>
+          <figcaption class="cap">
+            <span class="slot"><span class="cap-label">Task: put the apple in the bowl</span><span class="live"><span class="cap-item slow" data-from="2.3" data-to="3.4">Slow motion</span><span class="cap-item bad" data-from="3.4" data-to="6.2">Apple dropped</span><span class="cap-item bad" data-from="6.2" data-to="99">Bowl still empty</span></span></span>
+          </figcaption>
           </figure>
           <div class="paper-body">
             <div class="paper-meta"><span class="venue pending">Under review</span><span>2026</span></div>
@@ -157,7 +157,8 @@
           </div>
         </article>
         <article class="paper has-media">
-          <figure class="paper-media">
+          <figure class="clip">
+          <div class="paper-media">
             <svg class="pipeline" viewBox="0 0 200 150" role="img" aria-label="Animated pipeline: a legal question goes to two stacks that search the lex.uz corpus. Cloud: Gemini Embedding 001 retriever and Gemini 3 Flash generator. On-premises: our UTE-1 retriever and Qwen 3.6 generator. Each returns an answer that cites the provisions it used.">
               <rect class="pl-bg" width="200" height="150" rx="6"/>
               <path class="pl-edge" d="M100 24 V30 H43 V38 M100 30 H157 V38 M43 62 V72 M157 62 V72 M43 96 V106 H157 V96 M100 106 V114"/>
@@ -181,6 +182,10 @@
               <circle class="pl-dot" r="2.8" opacity="0"><animateMotion dur="6s" repeatCount="indefinite" path="M100 24 V30 H43 V106 H100 V114" keyPoints="0;.348;.348;.515;.515;1;1" keyTimes="0;.14;.3;.4;.55;.68;1" calcMode="linear"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.03;.68;.72;1" dur="6s" repeatCount="indefinite"/></circle>
               <circle class="pl-dot pl-dot-ours" r="2.8" opacity="0"><animateMotion dur="6s" repeatCount="indefinite" path="M100 24 V30 H157 V106 H100 V114" keyPoints="0;.348;.348;.515;.515;1;1" keyTimes="0;.14;.3;.4;.55;.68;1" calcMode="linear"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.03;.68;.72;1" dur="6s" repeatCount="indefinite"/></circle>
             </svg>
+          </div>
+          <figcaption class="cap">
+            <span class="slot"><span class="cap-label">Same pipeline, cloud and on-prem</span></span>
+          </figcaption>
           </figure>
           <div class="paper-body">
             <div class="paper-meta"><span class="venue">EMNLP 2026 Industry Track</span></div>
@@ -204,12 +209,15 @@
       <section id="projects" aria-labelledby="projects-title">
         <h2 id="projects-title"><a href="#projects">Projects</a></h2>
         <article class="paper has-media">
-          <figure class="paper-media story">
+          <figure class="clip">
+          <div class="paper-media story">
             <video src="assets/media/roboeval.mp4" poster="assets/media/roboeval.jpg" width="440" height="330" muted loop playsinline autoplay preload="metadata" aria-label="Two Franka arms in simulation completing the eight challenge tasks, four at a time: lifting a pot, lifting a tray, stacking two blocks, rotating a valve, handing over a rod, packing a box, and picking and shelving books."></video>
             <span class="ov-panels grid" aria-hidden="true"></span>
-            <span class="ov ov-tag" style="left:6px" data-from="0" data-to="9.5">Tasks 1&ndash;4 of 8</span>
-            <span class="ov ov-tag" style="left:6px" data-from="9.5" data-to="99">Tasks 5&ndash;8 of 8</span>
             <div class="ov-track" aria-hidden="true"><i></i><b style="left:50%"></b></div>
+          </div>
+          <figcaption class="cap">
+            <span class="slot"><span class="cap-label">Simulation, all eight tasks</span><span class="live"><span class="cap-item" data-from="0" data-to="9.5">Tasks 1&ndash;4</span><span class="cap-item" data-from="9.5" data-to="99">Tasks 5&ndash;8</span></span></span>
+          </figcaption>
           </figure>
           <div class="paper-body">
             <div class="paper-meta"><span class="venue">2nd place, CoRL 2026</span></div>
@@ -256,7 +264,7 @@
     // Annotations: each overlay shows while currentTime is within
     // [data-from, data-to), so labels stay in step with the footage.
     function syncStory(v){
-      var fig=v.parentNode,ovs=fig.querySelectorAll('.ov'),bar=fig.querySelector('.ov-track i'),raf=0;
+      var fig=v.closest('.clip')||v.parentNode,ovs=fig.querySelectorAll('[data-from]'),bar=fig.querySelector('.ov-track i'),raf=0;
       if(!ovs.length)return;
       function tick(){
         var t=v.currentTime;
