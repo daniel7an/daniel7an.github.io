@@ -10,7 +10,7 @@ Run `python3 -m http.server 8000` and open http://localhost:8000.
 
 ## Edit
 
-Edit `index.html` for content and `style.css` for appearance. Replace `assets/portrait.jpg` to change the photo. GitHub Pages serves the root of the `main` branch.
+Edit `index.html` for content and `style.css` for appearance. Keep each news item to one line on desktop: name the thing and link it; details belong in Research or Projects. Replace `assets/portrait.jpg` to change the photo. GitHub Pages serves the root of the `main` branch.
 
 ## Content sources
 
