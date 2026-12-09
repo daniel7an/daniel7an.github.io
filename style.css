@@ -61,6 +61,8 @@ h3{font-size:var(--fs-md);line-height:1.35;font-weight:600;margin:0 0 7px}
 h3 a{color:var(--text)}
 .authors{font-size:var(--fs-sm);color:var(--muted);margin-bottom:9px}
 .authors strong{color:var(--text)}
+.authors sup{font-size:.75em;line-height:0}
+.equal-note{display:block;font-size:.9em;margin-top:2px}
 .paper-description{font-size:var(--fs-base);line-height:1.65;color:var(--text2);margin-bottom:0}
 .paper-links{margin-top:12px;font-size:var(--fs-sm)}
 .paper-body{min-width:0}
