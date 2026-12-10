@@ -36,6 +36,7 @@ h1{font-size:var(--fs-h1);line-height:1.1;letter-spacing:-.6px;font-weight:600;m
 .lead{font-size:var(--fs-lead);line-height:1.45;font-weight:400;color:var(--text);letter-spacing:-.1px;max-width:30em}
 .role a{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px;white-space:nowrap}
 .role a:hover{color:var(--link);text-decoration-color:currentColor}
+.role .logo{margin-left:.2em}
 p{margin:0 0 16px}
 strong{font-weight:600}
 .portrait{display:block;width:176px;height:176px;object-fit:cover;object-position:center 30%;border-radius:50%;margin-top:6px}
