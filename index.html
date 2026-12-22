@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#141517">
-  <script>try{if(localStorage.getItem('theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
+  <meta name="theme-color" content="#ffffff">
+  <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
   <meta name="description" content="Tatul Danielyan, Robotics Researcher at Metric AI Lab, working on robot learning and embodied AI: reliable manipulation, failure detection and recovery.">
   <meta property="og:title" content="Tatul Danielyan">
   <meta property="og:description" content="Robotics Researcher at Metric AI Lab. Robot learning and embodied AI, with a focus on reliable manipulation, failure detection and recovery.">
@@ -23,7 +23,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/ibmplexsans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/sourceserif4-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=20261210c">
+  <link rel="stylesheet" href="style.css?v=20261222">
   <title>Tatul Danielyan | Robotics Researcher</title>
   <script type="application/ld+json">
   {
@@ -32,7 +32,7 @@
     "name": "Tatul Danielyan",
     "url": "https://daniel7an.github.io/",
     "image": "https://daniel7an.github.io/assets/portrait.jpg",
-    "jobTitle": "AI Researcher",
+    "jobTitle": "Robotics Researcher",
     "worksFor": {"@type": "Organization", "name": "Metric AI Lab", "url": "https://metricailab.com"},
     "alumniOf": {"@type": "CollegeOrUniversity", "name": "National Polytechnic University of Armenia"},
     "knowsAbout": ["Robot learning", "Embodied AI", "Robotic manipulation", "Vision-language models", "Retrieval-augmented generation"],
@@ -246,7 +246,7 @@
 
       <section id="background" aria-labelledby="background-title">
         <h2 id="background-title"><a href="#background">Background</a></h2>
-        <div class="background-row"><div><h3><img class="logo" src="assets/metric.svg" alt="" width="14" height="14">Metric AI Lab</h3><p>AI Researcher</p></div><span class="dates">2024–present</span></div>
+        <div class="background-row"><div><h3><img class="logo" src="assets/metric.svg" alt="" width="14" height="14">Metric AI Lab</h3><p>Robotics Researcher</p></div><span class="dates">2024–present</span></div>
         <div class="background-row"><div><h3><img class="logo logo-npua" src="assets/npua.svg" alt="" width="34" height="14">National Polytechnic University of Armenia</h3><p>BSc in Artificial Intelligence</p></div><span class="dates">2023–2027 (expected)</span></div>
       </section>
 
@@ -259,16 +259,16 @@
       </figure>
     </footer>
   </div>
-  <button class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="true"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+  <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
   <script>
   (function(){
     var r=document.documentElement,b=document.querySelector('.theme-toggle'),m=document.querySelector('meta[name=theme-color]');
-    function isDark(){return r.dataset.theme!=='light'}
-    function sync(){var d=isDark();b.setAttribute('aria-pressed',d);b.setAttribute('aria-label',d?'Switch to light theme':'Switch to dark theme');m.content=d?'#141517':'#faf9f6'}
+    function isDark(){return r.dataset.theme==='dark'}
+    function sync(){var d=isDark();b.setAttribute('aria-pressed',d);b.setAttribute('aria-label',d?'Switch to light theme':'Switch to dark theme');m.content=d?'#141517':'#ffffff'}
     sync();
     b.addEventListener('click',function(){
       var d=isDark();
-      if(d){r.dataset.theme='light'}else{delete r.dataset.theme}
+      if(d){delete r.dataset.theme}else{r.dataset.theme='dark'}
       try{localStorage.setItem('theme',d?'light':'dark')}catch(e){}
       sync();
     });
